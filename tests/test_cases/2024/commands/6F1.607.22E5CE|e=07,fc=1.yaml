@@ -1,6 +1,11 @@
 command_id: 6F1.607.22E5CE|e=07,fc=1
 test_cases:
 - expected_values:
+    I5_HVBAT_SOC_V2: 44.71
+  response: |-
+    607F1100962E5CE1177
+    607F121115311B5
+- expected_values:
     I5_HVBAT_SOC_V2: 46.28
   response: |-
     607F1100962E5CE1214
