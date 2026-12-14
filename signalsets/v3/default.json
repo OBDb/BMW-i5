@@ -56,7 +56,7 @@
   "signals": [
     {"id": "I5_HVBAT_V_2", "path": "Battery", "fmt": { "len": 16, "max": 655.35, "div": 100, "unit": "volts" }, "name": "HV voltage, second reading"}
   ]},
-{ "hdr": "6F1", "rax": "607", "eax": "07", "fcm1": true, "dbg": true, "cmd": {"22": "E54B"}, "freq": 5,
+{ "hdr": "6F1", "rax": "607", "eax": "07", "fcm1": true, "cmd": {"22": "E54B"}, "freq": 5, "dbgfilter": { "from": 2025 },
   "signals": [
     {"id": "I5_HVBAT_V_3", "path": "Battery", "fmt": { "len": 16, "max": 655.35, "div": 100, "unit": "volts" }, "name": "HV voltage, third reading"}
   ]},
@@ -64,7 +64,7 @@
   "signals": [
     {"id": "I5_BAT_V", "path": "Battery", "fmt": { "len": 16, "max": 655, "div": 100, "unit": "volts" }, "name": "Battery voltage"}
   ]},
-{ "hdr": "6F1", "rax": "607", "eax": "07", "fcm1": true, "dbg": true, "cmd": {"22": "E553"}, "freq": 5,
+{ "hdr": "6F1", "rax": "607", "eax": "07", "fcm1": true, "cmd": {"22": "E553"}, "freq": 5, "dbgfilter": { "from": 2025 },
   "signals": [
     {"id": "I5_HVBAT_CELL_V_MIN", "path": "Battery", "fmt": {           "len": 16, "max": 65.535, "div": 1000, "unit": "volts" }, "name": "HV battery cell voltage, min"},
     {"id": "I5_HVBAT_CELL_V_MAX", "path": "Battery", "fmt": {"bix": 16, "len": 16, "max": 65.535, "div": 1000, "unit": "volts" }, "name": "HV battery cell voltage, max"}
