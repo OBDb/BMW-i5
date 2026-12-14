@@ -1,0 +1,8 @@
+command_id: 6F1.607.22E553|e=07,fc=1
+test_cases:
+- expected_values:
+    I5_HVBAT_CELL_V_MAX: 3.728
+    I5_HVBAT_CELL_V_MIN: 3.719
+  response: |-
+    607F1100762E5530E87
+    607F1210E90

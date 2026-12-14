@@ -1,0 +1,5 @@
+command_id: 6F1.607.22E54B|e=07,fc=1
+test_cases:
+- expected_values:
+    I5_HVBAT_V_3: 402.14
+  response: 607F10662E54B9D1600
