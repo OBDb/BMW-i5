@@ -1,0 +1,11 @@
+command_id: 6F1.607.22E54A|e=07,fc=1
+test_cases:
+- expected_values:
+    I5_HVBAT_V_2: 412.75
+  response: 607F10562E54AA13B
+- expected_values:
+    I5_HVBAT_V_2: 414.66
+  response: 607F10562E54AA1FA
+- expected_values:
+    I5_HVBAT_V_2: 414.86
+  response: 607F10562E54AA20E

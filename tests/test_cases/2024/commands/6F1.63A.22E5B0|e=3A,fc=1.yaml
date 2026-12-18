@@ -1,0 +1,5 @@
+command_id: 6F1.63A.22E5B0|e=3A,fc=1
+test_cases:
+- expected_values:
+    I5_GEAR_SHIFT_3A: PARK
+  response: 63AF10462E5B008
