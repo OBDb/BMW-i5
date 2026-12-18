@@ -1,0 +1,22 @@
+command_id: 6F1.607.22E561|e=07,fc=1
+test_cases:
+- expected_values:
+    I5_HVBAT_CURRENT: -20.02
+  response: |-
+    607F1100762E5610000
+    607F12107D2
+- expected_values:
+    I5_HVBAT_CURRENT: -20.16
+  response: |-
+    607F1100762E5610000
+    607F12107E0
+- expected_values:
+    I5_HVBAT_CURRENT: -20.47
+  response: |-
+    607F1100762E5610000
+    607F12107FF
+- expected_values:
+    I5_HVBAT_CURRENT: -20.99
+  response: |-
+    607F1100762E5610000
+    607F1210833

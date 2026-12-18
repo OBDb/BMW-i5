@@ -52,7 +52,7 @@
     {"id": "I5_HVBAT_C_OCV_AVG",        "path": "Battery", "fmt": {"bix": 272, "len": 16, "max": 6.5535,                 "div": 10000,               "unit": "volts"       }, "name": "Cell OCV (avg)"},
     {"id": "I5_HVBAT_IMPEDANCE_ALPHA",  "path": "Battery", "fmt": {"bix": 288, "len": 16, "max": 6.5535,                 "div": 10000,               "unit": "scalar"      }, "name": "Aging factor"}
   ]},
-{ "hdr": "6F1", "rax": "607", "eax": "07", "fcm1": true, "dbg": true, "cmd": {"22": "E54A"}, "freq": 5,
+{ "hdr": "6F1", "rax": "607", "eax": "07", "fcm1": true, "cmd": {"22": "E54A"}, "freq": 5, "dbgfilter": { "from": 2025 },
   "signals": [
     {"id": "I5_HVBAT_V_2", "path": "Battery", "fmt": { "len": 16, "max": 655.35, "div": 100, "unit": "volts" }, "name": "HV voltage, second reading"}
   ]},
@@ -60,7 +60,7 @@
   "signals": [
     {"id": "I5_HVBAT_V_3", "path": "Battery", "fmt": { "len": 16, "max": 655.35, "div": 100, "unit": "volts" }, "name": "HV voltage, third reading"}
   ]},
-{ "hdr": "6F1", "rax": "607", "eax": "07", "fcm1": true, "dbg": true, "cmd": {"22": "E54D"}, "freq": 5,
+{ "hdr": "6F1", "rax": "607", "eax": "07", "fcm1": true, "cmd": {"22": "E54D"}, "freq": 5, "dbgfilter": { "from": 2025 },
   "signals": [
     {"id": "I5_BAT_V", "path": "Battery", "fmt": { "len": 16, "max": 655, "div": 100, "unit": "volts" }, "name": "Battery voltage"}
   ]},
@@ -150,7 +150,7 @@
     {"id": "I5_HVBAT_CELL_V_77", "path": "Battery", "fmt": {"bix": 1216, "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 77 voltage"},
     {"id": "I5_HVBAT_CELL_V_78", "path": "Battery", "fmt": {"bix": 1232, "len": 16, "max": 65.535, "div": 1000, "nullmax": 32.767, "unit": "volts" }, "name": "HV battery cell 78 voltage"}
   ]},
-{ "hdr": "6F1", "rax": "607", "eax": "07", "fcm1": true, "dbg": true, "cmd": {"22": "E561"}, "freq": 1,
+{ "hdr": "6F1", "rax": "607", "eax": "07", "fcm1": true, "cmd": {"22": "E561"}, "freq": 1, "dbgfilter": { "from": 2025 },
   "signals": [
     {"id": "I5_HVBAT_CURRENT", "path": "Battery", "fmt": { "len": 32, "max": 1000, "min": -1000, "mul": -1, "div": 100, "sign": true, "unit": "amps" }, "name": "High voltage battery current"}
   ]},
@@ -530,7 +530,7 @@
   "signals": [
     {"id": "I5_STEER_TQ", "path": "Engine", "fmt": { "len": 16, "max": 255, "min": -256, "div": 128, "sign": true, "unit": "newtonMeters" }, "name": "Steering torque"}
   ]},
-{ "hdr": "6F1", "rax": "63A", "eax": "3A", "fcm1": true, "dbg": true, "cmd": {"22": "E5B0"}, "freq": 1,
+{ "hdr": "6F1", "rax": "63A", "eax": "3A", "fcm1": true, "cmd": {"22": "E5B0"}, "freq": 1, "dbgfilter": { "from": 2025 },
   "signals": [
     {"id": "I5_GEAR_SHIFT_3A", "path": "Transmission", "name": "Shift gear", "description": "Gear selector position. D reads the same in B mode, see DB57. The ECU does not answer while DC charging. Layout and readings from the iX1.", "fmt": {"len": 8, "map": {
           "5": { "description": "Drive",   "value": "DRIVE" },
