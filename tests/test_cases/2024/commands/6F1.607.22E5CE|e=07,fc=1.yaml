@@ -26,15 +26,15 @@ test_cases:
     607F1100962E5CE1A25
     607F1211A081A50
 - expected_values:
+    I5_HVBAT_SOC_V2: 71.69
+  response: |-
+    607F1100962E5CE1C01
+    607F1211BE11C3C
+- expected_values:
     I5_HVBAT_SOC_V2: 76.79
   response: |-
     607F1100962E5CE1DFF
     607F1211DDD1E33
-- expected_values:
-    I5_HVBAT_SOC_V2: 79.38
-  response: |-
-    607F1100962E5CE1F02
-    607F1211EDE1F37
 - expected_values:
     I5_HVBAT_SOC_V2: 81.29
   response: |-
