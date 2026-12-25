@@ -1,0 +1,14 @@
+command_id: 6F1.629.22DC99|e=29,fc=1
+test_cases:
+- expected_values:
+    I5_TPMS_BAT_FR: 90
+    I5_TPMS_POS_FR: 211
+    I5_TP_FR: 2.825
+    I5_TP_SET_FR: 2.95
+    I5_TT_FR: 53
+  response: |-
+    629F1101B62DC99242A
+    629F1212C83D30B0935
+    629F1220B86FF796400
+    629F12358005A000000
+    629F12402020303
